@@ -1,0 +1,11 @@
+**/__pycache__/
+.vscode
+*.pkl
+*.pt
+*.safetensors
+data/
+ckpt/
+src/evaluation/outputs
+.venv/
+venv/
+*.log
